@@ -1,0 +1,40 @@
+/* Mohamed Fahmy Cars - showroom night: graphite, silver, the brand's red. Sharp geometric type. */
+:root{--scheme:dark;--bg:#0b0d12;--bg2:#12151c;--card:#141821;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.2);--tx:#f3f4f6;--tx2:#d3d6dc;--mut:#9097a3;--acc:#d7262e;--acc2:#c9ced6;--accTx:#fff;--btn:#d7262e;--in:#10131a;--glow:rgba(215,38,46,.1);--disp:'Sora',sans-serif;--dispAr:'Readex Pro',var(--ar);--dispW:700;--r:16px;--rb:10px}
+html[lang=en] h1,html[lang=en] h2{font-weight:700;letter-spacing:-.03em;line-height:1}
+em{font-style:normal;color:var(--acc2);font-weight:300}
+.brand b{font-family:var(--disp);font-weight:800;letter-spacing:-.01em}
+html[lang=ar] .brand b{font-family:var(--dispAr)}
+.hero.cine .hero-media:after{background:linear-gradient(90deg,rgba(8,9,13,.92),rgba(8,9,13,.15) 72%),linear-gradient(0deg,#0b0d12,transparent 35%)}
+html[dir=rtl] .hero.cine .hero-media:after{background:linear-gradient(270deg,rgba(8,9,13,.92),rgba(8,9,13,.15) 72%),linear-gradient(0deg,#0b0d12,transparent 35%)}
+.marquee{background:#12151c;border-color:var(--line)}.mq div{font-family:var(--disp);font-weight:700;font-size:22px;color:var(--acc2);text-transform:uppercase;letter-spacing:.04em}.mq i{color:var(--acc)}
+.sv-panel,.why-c,.rv,.vcard,.book,.done{background:var(--card);border:1px solid var(--line)}
+.why-c{border-inline-start:3px solid var(--acc)}.why-c .n{color:var(--acc);font-family:var(--disp)}
+.stars{color:#f5b301}
+.foot{background:#07080b}.foot .brand small,.foot .call{color:var(--acc2)}
+/* car finder */
+.cf{max-width:1260px;margin:0 auto;display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:start}
+.cf-stage{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:#000;position:sticky;top:90px}
+.cf-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 5s ease}
+.cf-img.on{opacity:1;transform:scale(1)}
+.cf-stage:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,7,10,.88),transparent 50%);pointer-events:none}
+.cf-cap{position:absolute;left:22px;right:22px;bottom:18px;z-index:1;display:grid;gap:2px;color:#fff}
+.cf-cap small{text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--acc);font-weight:700}
+.cf-cap b{font-family:var(--disp);font-size:34px;letter-spacing:-.02em}html[lang=ar] .cf-cap b{font-family:var(--dispAr)}
+.cf-cap span{font-size:14px;color:#cdd2da}
+.cf-side{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:12px}
+.cf-l{font-weight:700;font-size:13px;color:var(--tx2);margin-bottom:6px}
+.cf-b{display:grid;gap:8px}
+.cf-b button{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center;padding:6px;border-radius:14px;border:1px solid var(--line);text-align:start;color:var(--tx)}
+.cf-b img{width:86px;height:58px;border-radius:10px;object-fit:cover}
+.cf-b b{display:block;font-size:15px}.cf-b small{font-size:12px;color:var(--mut)}
+.cf-b button.on{border-color:var(--acc);background:rgba(215,38,46,.08)}
+.cf-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cf-seg{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--in);border:1px solid var(--line)}
+.cf-seg button{flex:1;padding:9px 6px;border-radius:9px;font-weight:700;font-size:13px;color:var(--mut)}
+.cf-seg button.on{background:var(--acc);color:#fff}
+.cf-chk{display:flex!important;align-items:center;gap:10px;font-weight:600;font-size:14px;cursor:pointer}
+.cf-chk input{width:20px;height:20px;accent-color:var(--acc)}
+.cf-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#7ddc8a}
+.feat input,.feat select,.feat label{min-width:0}
+@media (max-width:1000px){.cf{grid-template-columns:1fr}.cf-stage{position:relative;top:0}}
+@media (max-width:560px){.cf-2{grid-template-columns:1fr}.cf-side{padding:14px}.cf-stage{border-radius:16px}.cf-cap b{font-size:26px}.top:not(.solid) .btn.pri{display:none}}
